@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月06日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月06日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>把一份写好的设计说明文件放进项目里，让AI编程助手照着它生成风格统一的网页界面。适合想让AI做出的页面保持品牌视觉一致、又不想依赖设计软件导出文件的开发者。这个仓库收集了针对多个流行品牌设计系统的DESIGN.md分析，文件是纯文本Markdown，包含整理过的设计模式、设计变量和规则，不涉及Figma导出或JSON结构，也不需要专门工具，复制到项目根目录即可使用。今日新增1,600star、总star134,918、主要语言未标注。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">VoltAgent/awesome-design-md →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">今天第一个项目挺有意思，是把品牌设计系统整理成 DESIGN.md 的合集，丢进项目里让编码 agent 照着生成 UI。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">我先说清它是什么——就是一堆纯文本的 markdown 设计文档，写的是分析过的模式、token 和规则，没有 Figma 导出也没有 JSON schema。作者宣称能让 agent 生成视觉一致的界面，但“高质量”这个说法目前只有 README 的自述，没有对照实测。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对普通人来说卖点很直接：不用懂设计系统，复制一个文件进去，让 AI 照着搭页面。适合本来就在用编码 agent、又想让界面别太随意的人。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我举个：你做一个内部工具，想让按钮、间距、配色统一，就把对应品牌的 DESIGN.md 放项目根目录，让 agent 按它生成组件。最小尝试就是先拿一个页面、一个现成文件跑一遍，看生成结果跟你预期差多少，别整站一起上。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">限制得说清楚：资料没说这些分析是怎么做的、覆盖多少组件、agent 具体怎么读它。所以“保持一致”能到什么程度，得自己拿样本验。另外 13 万 star 只是关注度，303 个 open issue 只说明反馈多，不代表维护节奏。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁呢——想快速统一视觉风格、又不打算请设计师的小团队可以试；如果你需要严格的设计规范落地或者品牌合规，光靠一份 markdown 分析文档，这个限制我容忍不了，该走正式设计系统。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">补充一句，部署和兼容条件资料没给，先确认你用的 agent 支不支持读这个文件，再动手。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>作者把自己日常真正写工程代码时用的AI助手技能整理出来，供别人直接取用。适合不想被固定流程绑住、希望自己掌控开发节奏的工程师。这些技能刻意做得小巧、易改、可组合，与那些试图接管整个开发流程的做法不同，避免流程本身出问题后难以排查。仓库以Shell为主，内容来自作者自己的.agents目录。今日新增1,125star、总star340,569、主要语言Shell。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">第二个是 mattpocock/skills，我们上次聊过，今天它又上榜了，得看看是不是有新变化。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，上次我们说的是它主打小而可组合、不接管流程。这次资料还是这个定位，作者明确说 GSD、BMAD、Spec-Kit 那类方案会拿走控制权、出问题难排查。这些是作者的主张，不是第三方验证。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">我上次的结论是适合已经在用 AI 编码、又不想被整套流程绑死的人，这个我保留。这次还是那个取舍：想全自动的人会觉得要自己拼。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用还是举实例：让它整理需求清单再拆任务，或者按固定格式做代码审查。最小尝试就挑跟你日常最贴的一个技能，用一个小需求跑一遍，别一上来接整个项目。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">有个待核实的点没变：34 万 star 只是关注度，246 个 open issue 只说明反馈多。想用的话先看你那个技能最近有没有人报问题、作者回不回，这个资料没给。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">愿意自己动手调的人可以试，想要开箱即用全自动的跳过——这条跟上回一致，反复上榜大概说明这类需求一直在。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>运行比特币网络的核心软件，普通人可以用它参与比特币网络并管理自己的比特币钱包。适合想自行验证交易、不依赖第三方服务的比特币用户和开发者。它连接比特币点对点网络，下载并完整验证区块和交易，同时包含钱包和可选择性构建的图形界面；代码以MIT许可证发布，主分支持续构建和测试，并定期从发布分支打标签。今日新增307star、总star91,330、主要语言C++。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/bitcoin/bitcoin" target="_blank">bitcoin/bitcoin →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">第三个是 bitcoin/bitcoin，Bitcoin Core 的集成和暂存仓库，老项目了，2010 年建的。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它是什么得说准：连到比特币点对点网络，下载并完整校验区块和交易，还带钱包和可选编译的图形界面。这是它的定位，不是“比特币本身”。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">普通人看到这个容易误会成能赚钱的工具，其实它是节点软件。适合谁？想自己跑全节点、验证交易、参与网络的人。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用比如你自己跑一个节点，不依赖第三方就能验证收到的交易。最小尝试：先去官网下载现成二进制版本，别急着自己编译，跑起来同步看看。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">限制要讲：README 明说主分支不保证完全稳定，正式用应该走 tag 发行版。882 个 open issue 只说明这是个活跃大项目，不能直接推维护好坏。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍编译和同步门槛、愿意自己折腾的人适合；只想买卖币、要开箱即用的人该跳过，这个限制对他们的目标来说不值得忍。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>为Cursor编辑器提供官方插件，让常用开发工具和服务的功能接入到编程环境里。适合使用Cursor并想扩展其能力的开发者。每个插件是仓库根目录下的独立文件夹，带有自己的.cursor-plugin/plugin.json清单文件，仓库同时给出插件规范；现有插件涵盖教学辅助、持续学习、团队工作流和分支审查等类别，作者包括Cursor官方和外部开发者。今日新增274star、总star21,926、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/cursor/plugins" target="_blank">cursor/plugins →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">第四个 cursor/plugins，也是回访项目，上次我们聊过，今天又上榜。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">上次我们提醒过 753 个 open issue 只代表反馈量，官方响应速度得自己翻 issue 看。这次资料给的是 761 个，还是同一个性质，不能由数量推维护能力。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">我上次说适合已经在 Cursor 里干活、愿意一个个试的人，这个不变。还在选工具阶段的，别为一个插件就把生态定死。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用比如想让 agent 记住项目约定，就先试那个增量记忆的插件，它用高信号要点更新 AGENTS.md。最小尝试还是装一个、用一周，别一次全上。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这次资料多了些插件清单，像教学、团队工具包、分支审查这些，但每个插件实际效果资料没细说，得看各自目录和 issue。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">结论保留：挑一个试，别全上。反复上榜说明 Cursor 用户基数在，不代表每个插件都适合你。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>一套可以自己部署的WhatsApp客户关系管理模板，帮企业在WhatsApp上集中处理客户沟通和销售。适合想自建客服与销售系统、自行掌控数据和品牌的团队。它基于官方WhatsAppBusinessAPI，提供共享收件箱、联系人、销售管道、群发消息和无代码自动化，采用MIT许可证，可以克隆或fork后改成自己的品牌并自行托管，仓库本身就是产品。今日新增167star、总star3,290、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/ArnasDon/wacrm" target="_blank">ArnasDon/wacrm →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最后一个是 ArnasDon/wacrm，开源的 WhatsApp CRM 模板，可以自托管。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">定位要说清：MIT 许可，基于官方 WhatsApp Business API，做共享收件箱、联系人、销售管道、群发和无代码自动化。作者还特意声明别跟同名的 Chrome 扩展和 Shopify 应用搞混。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁挺明确：想自己掌控客户数据、愿意 fork 改品牌自己托管的小团队。不适合想要开箱即用 SaaS 的人，自托管意味着运维得自己扛。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用比如小电商把客户咨询集中到一个共享收件箱，按销售管道跟进。最小尝试：先 fork 下来在测试环境跑通，接一个测试号码验证收发，别直接上生产。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">限制有依据：它依赖官方 WhatsApp Business API，这意味着要满足平台的接入条件和审核，资料没细说这些门槛；3 千多 star、38 个 open issue 都只是线索，不代表成熟度。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能接受自托管和平台接入流程的人可以试；如果你要的是零运维、立刻能用的客服系统，这些限制容忍不了，该看现成服务。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">行，今天几个项目边界都摆清了，新项目先看能不能跑通再谈好坏，老项目看它反复上榜背后的真需求。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
