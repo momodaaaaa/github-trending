@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月13日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月13日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个把本子、里番、写真、小说、音声和游戏资源聚合到一起的成人内容客户端，用户可以在一个应用里完成发现、阅读、观看和收藏。适合需要跨站找资源、追更订阅并希望离线保存的成年用户。它提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护，支持简体中文、繁體中文、日本語、한국어、English等多种界面语言，主要面向Android7.0及以上设备，可从Releases页面下载安装包。今日新增1,618star、总star9,955、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">今天第一个项目挺特殊，跨平台成人内容聚合客户端，TypeScript 写的，近万星，今天涨了一千六。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">先分清它宣称什么和资料说了什么——README 明确列了聚合搜索、排行榜、阅读播放、订阅追更、离线下载、隐私保护，还有多语言，但“隐私保护”具体怎么实现，片段里没展开。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">这类产品的用户目标其实很直接：不想在十几个站点间跳来跳去，要一个入口搞定发现和收藏。适合能接受“内容源依赖第三方站点”的人，不适合想要稳定长期服务的人。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我想到的是追更——订阅一个系列，有更新就提醒，离线缓存在通勤时看。最小尝试我建议先在 Android 7.0+ 的设备上装 release 包，只开一个订阅试几天，看更新提醒和下载是否正常。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">要注意的是聚合类客户端的内容可用性取决于源站，源站一改结构或者下线，功能就可能失效；资料没提它怎么处理源失效，这得自己验证。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对，还有隐私这块，README 提了但没给机制细节，介意的人最好先看清楚它本地存了什么、要不要联网账号。能容忍源站波动、只当工具用的人可以试；想要“打开就有稳定内容”的人跳过。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">所以先小范围试订阅和下载这条链路，稳了再谈长期用，这个我认。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个能让你的编程助手变身安全审计员的技能包，帮你在整个代码库里系统性地查找安全漏洞。适合在仓库里想快速做一次安全体检、或在持续集成中审查每次改动的开发者。它会先读取仓库并告知计划运行的流程、使用的助手数量、耗时和成本，经确认后启动多阶段审计；六阶段工作流由相互隔离的助手在沙箱中复现问题，产出可机器读取且经过独立验证的发现，也可在CI中对照审计结果审查每次变更。今日新增1,416star、总star86,345、主要语言JavaScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank">cloudflare/security-audit-skill →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这个我们上次聊过，Cloudflare 那个安全审计 skill，这次又上榜了，涨了一千四。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">上次我担心的是崩溃行为和宿主依赖没写清，还有“先手动跑通一个小仓库”这条路。这次描述里多了“六阶段隔离 agent、在沙箱里复现发现”，这是新东西，值得重新看。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，README 说它会先告诉你打算跑什么、几个 agent、多久、花多少钱，再问你要不要开始——这回应了一部分“不知道第一步干嘛”的问题。但“independently verified”到底怎么核验、误报率多少，资料还是没给。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁呢？适合愿意花点成本换一份机器可读问题清单的团队；如果只想要一句“过没过”，它可能还是给不了。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我还是建议先在一个小仓库手动跑一次，看它报的计划和实际花费对不对得上，再看报告读不读得懂，别一上来挂 CI。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">另外它自称是 Cloudflare 漏洞发现 harness 的起点，这话是作者宣称，能不能在你这套代码上复现同类效果，得拿已知有问题的样本试。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能接受“先花一次钱看它靠不靠谱”的人可以试；预算紧、只想白嫖结论的人再等等。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个面向《流放之路2》玩家的离线配装规划工具，不用登录游戏就能提前算好角色该怎么搭配技能和装备。适合想在下副本前把伤害、生存和资源消耗算清楚的玩家。它提供较完整的攻防计算，可算出技能每秒伤害、持续伤害、生命/魔力/能量护盾总量，并把光环、增益、充能、诅咒和怪物抗性等因素纳入有效伤害估算，还能计算生命与魔力保留；侧边栏显示角色属性摘要，详细计算标签页展示数值推导过程，支持全部技能。今日新增108star、总star2,203、主要语言Lua。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2" target="_blank">PathOfBuildingCommunity/PathOfBuilding-PoE2 →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">这个我们也聊过，PoE2 的离线配装规划器，Lua 写的，两千多星。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">上次的疑问是它跟游戏版本的同步机制没写清。这次 README 还是讲计算能力——DPS、持续伤害、生命法力护盾、光环增益、抗性这些，版本同步这块资料依旧没提。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意研究数值、能接受数据可能滞后于版本的玩家；只想随便玩玩、不想折腾配置的直接跳过。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景还是开新赛季前先在离线工具里配装算伤害，省通货。最小尝试我建议拿一个现成攻略的 build 照着录进去，看算出来的数跟攻略对不对得上。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，这是最直接的校验方式；如果对不上，先看发布记录和 issue 里有没有版本相关的反馈，再决定信不信它的数。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍“工具数可能慢半拍、需要自己对一下”的人可以用；把它的数当唯一真理的人不行。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个免费的本地插件，能把工具输出挡在你的编程助手上下文窗口之外，让对话不被大量无关内容占满。适合经常用编程助手处理长任务、又担心上下文被撑爆或数据外传的开发者。它用沙箱和SQLite全文检索来保存与查找这些输出，据称可让上下文中的字节数减少约99%，兼容ClaudeCode、Codex、Pi、OMP、OpenCode、GeminiCLI、CopilotCLI等十余种助手，零遥测，所有使用数据留在本机；同名的托管服务Gateway则是另外收费的独立产品。今日新增1,274star、总star37,988、主要语言JavaScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">这个是新面孔，一个本地插件，把工具输出挡在 coding agent 的上下文窗口外面，用沙箱加 SQLite FTS5 搜索，号称上下文里的字节少 99%。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它宣称支持 Claude Code、Codex、Gemini CLI 等十来个 agent，零遥测，插件永久免费；另外有个单独的 Gateway 托管服务是订阅制。要注意“99% 更少字节”是作者宣称，得看你自己的工具输出长什么样。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁？适合经常让 agent 跑命令、输出一大坨日志、结果把上下文撑爆的人。不适合本来工具输出就很小、或者不想多装一层插件的人。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我想到的是让 agent 跑测试，输出几百行，全塞进上下文又贵又乱。最小尝试我建议在单个项目里装上，只让它接管一两条高频命令的输出，看 agent 还能不能正常引用结果。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这里的关键是搜索能不能找回它挡掉的内容，资料没说召回质量，得自己拿一次真实调试试：挡掉的报错，agent 后面还找不找得到。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能接受“多一层本地依赖、换更省的上下文”这个取舍的人可以试；对插件来源和本地权限很敏感的人，先看清它沙箱和存储怎么做的再说。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这个项目让你的编程助手像屋里最懒的资深程序员那样思考，能不写的代码就不写。适合厌倦助手过度设计、希望改动尽量小而直接的开发者。它的理念是“最好的代码是你从未写过的代码”，引导助手少说话、少动手，用尽量精简的改动解决问题，从而减少不必要的代码量和返工；项目以JavaScript实现，提供带版本号的发布包，README以“他不说话，只写一行，然后它就能用”概括其风格。今日新增1,109star、总star210,717、主要语言JavaScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/DietrichGebert/ponytail" target="_blank">DietrichGebert/ponytail →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">最后一个我们也聊过，ponytail，“让 AI agent 像屋里最懒的资深开发那样思考”，二十多万星，今天又涨一千一。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">上次我关心的是文档里有没有把“什么算可以不写”的默认参数写清，issue 涨没涨。这次描述还是那句“最好的代码是你没写的代码”，规则细节资料里没多给。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，上次的边界问题还在：它是靠规则判断该不该写，还是靠模型感觉？资料没说明，这决定了它能不能进团队流程。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">上次我说想要的是能解释“为什么不该写”的 agent，不是不写代码的 agent。这个产品定位问题这次资料也没回答。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景是让 agent 先判断这段需求能不能用现成方案或几行搞定，省掉过度工程。最小尝试我建议拿一个小需求跑一次，看它输出的“不需要写”有没有理由，理由站不站得住。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">如果它只给结论不给依据，那在团队里就容易变成甩锅工具，这个得实测。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意逐条审它判断的人；想直接信任它省事的人，风险在你这儿。古月：所以还是那句，先让它解释，再决定信不信。</div>
+    <div class="time-tag">12:06</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
