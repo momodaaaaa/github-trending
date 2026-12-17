@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月17日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月17日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个能自动执行渗透测试的AI工具，帮安全团队模拟攻击者找漏洞。适合做红队演练、安全评估的工程师使用。项目用Python编写，README显示团队正把全部代码迁移到Rust，并开发Windows、Linux、macOS桌面应用。今日新增2614star、总star18084、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">Decepticon 上次我们聊过，这次又冲上来了，今天新增两千六百多 star，但 README 里还是没回答上次那个问题：到底有没有限定网段、只读这类开关。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，上次我们说要核实它有没有限制动作的配置项，这次资料片段里仍然只看到“正在移植到 Rust”和桌面应用的计划，没有新的边界说明。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">还有个细节，上次提到 25 个 issue，现在变成 94 了，这个只能说明反馈量大，不能直接说维护怎么样，但想用的人得自己翻翻哪些问题影响实际使用。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我想到的是安全团队在授权的靶场里跑一遍，看它输出的探测结果和操作记录；最小尝试还是在隔离环境里限定目标跑，别碰任何没授权的资产。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">能力边界这块资料没给清楚，它宣称“自主红队代理”，但自主到什么程度、会不会越界，都得看配置项和日志，没有这些就只能靠隔离兜底。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合有明确授权流程和隔离条件的团队；个人拿去扫别人的站，那不是工具问题，是法律问题，没有授权就跳过。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个开源的AI视频编辑器，可以剪辑自己的素材，也能让AI编程助手或免费Studio应用生成、重制任意视频。适合想用代码方式批量做视频的内容创作者和开发者。它用HTML写画面、渲染成MP4，支持ClaudeCode、Codex等工具，HeyGen出品。今日新增2118star、总star108734、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">HyperFrames 也回访一下，上次我们纠结的是它能不能常驻、内存泄漏的线索，还有那个“比 Remotion 快 40%”的作者宣称。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这次资料里还是没提内存泄漏，也没给 benchmark 的对照条件，所以那些数字继续当作者宣称看；想验证的人得自己拿同一段素材跑。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">我注意到它现在强调“用 Claude Code、Codex 或免费 Studio app”，这其实是在降低上手门槛，但上次说的“零配置”问题还在，Studio app 能不能真零配置出片，资料没写。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景还是做一段带字幕的短片子，最小尝试我建议先用 Studio app 跑十秒的，确认导出 MP4 的流程和依赖，别一上来就接 Claude Code。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">能力上它走的是“写 HTML、渲染 MP4”这条路，布局和合成分开，可控性高但在复杂动态效果上会露怯，这点上次说的还成立。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能接受装环境、自己验性能的人可以试；只想零配置出片，或者需要 serverless 常驻部署的，我建议先观望。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个用Rust从零重写的《我的世界》客户端，能继续玩原有的存档和服务器。适合想体验更快、更轻量Minecraft的玩家。它提供Windows、macOS、Linux启动器，但需要自备正版Minecraft:JavaEdition，官方提醒只从指定渠道下载。今日新增1040star、总star14879、主要语言Rust。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/horizon-rust/horizon" target="_blank">horizon-rust/horizon →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">Horizon 我们又聊到了，上次说先单独装一份、拿新世界跑十几分钟；这次资料里还是没提和原版客户端的互通情况。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，那个互通未知这次没被回答，想联机的人得先确认它连的就是自己平时用的服务器，别直接拿老存档上。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">open issues 现在一千二百多，上次是一千五百多，这个数字降了但也不能说明什么，只能说明反馈量在，具体哪些问题影响日常游玩得自己翻。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景就是拿它当对比实验，最小尝试还是单独装、新世界跑一段，看基本方块、存档、退出重进是否正常，再谈迁移。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它宣称“重写自 Minecraft 26.3、能玩现有世界和服务器”，但资料没写模组生态、红石这些复杂机制的支持情况，想深入的人得自己验证。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意当尝鲜者、能接受功能还不全的人；想稳定玩生存、依赖模组生态的，我建议先拿原版。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个用Rust写的原生微软Teams聊天客户端，登录工作账号就能用，主打快速和轻量。适合觉得官方Teams客户端太慢的办公用户。它支持Windows、Linux、macOS，macOS可用Homebrew安装，但属于非官方项目，复用Teams网页版接口，接口可能随时变化。今日新增825star、总star2660、主要语言Rust。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/danieldaeschle/rusty-teams" target="_blank">danieldaeschle/rusty-teams →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">Rusty Teams 上次我们聊过，当时说“快”是描述词没给对照数据，这次资料里还是没看到对照数据。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">上次我提的那点还在：它说用和 Teams 网页版相同的 web API，可以验证——登录时抓一次请求看凭据怎么走，别只信 README。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">这次资料里多了个细节，macOS 版还没公证，首次启动会被系统拦，得手动放行；这对普通用户是个门槛，能接受的人再装。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景还是老笔记本上 Teams 网页版卡、换这个只做聊天看消息；最小尝试是在非工作关键设备上装 release 版，登一次只收发几条消息，确认缓存和实时同步正常。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">能力边界上它明确说了“非官方、接口随时可能变”，这是作者自己写的限制，所以把它当关键办公工具就得承担接口变动的风险。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍接口随时变、出问题等社区修的人可以试；把 Teams 当关键办公工具、不能断的团队，先观望。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个用Go语言写的网站后端开发框架，灵感来自Node.js的Express，帮开发者快速搭建网络服务。适合用Go做API和Web服务的后端工程师。项目已发展到v3版本，文档、代码质量和测试覆盖率都有公开徽章展示，社区活跃、issue数量较少。今日新增33star、总star40728、主要语言Go。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/gofiber/fiber" target="_blank">gofiber/fiber →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">Fiber 是今天唯一一个老熟人，2020 年就创建了，四十千 star，今天涨得不多，算是稳定上榜的老项目了。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它定位很清楚，就是 Go 里 Express 风格的 web 框架，资料里挂了 godoc、goreportcard、codecov 这些，说明工程规范这块是有公开数据的。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">open issues 只有二十六个，这个数字小但不代表没人在用，更像是讨论和问题都收敛得比较好，具体得看 issue 里是什么。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景就是拿它快速起一个 JSON API，最小尝试是新建一个空目录、起一个返回 hello 的路由、跑起来看能通，再决定要不要深入。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">能力边界上它是框架不是平台，中间件生态、性能这些得看你自己场景；资料没给性能对比，别默认它比别的框架快。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合想要 Go 里接近 Express 写法、愿意自己搭中间件的人；如果需要开箱即用的全家桶，或者团队不熟 Go，那就先看看别的。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">那今天几个项目就聊到这，有授权和环境隔离的再动手，其余先观望。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
