@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月21日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月21日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>只要把想法告诉编程助手，它就能帮你做出带电影感的发布短片和动态设计画面。适合需要快速产出产品宣传片、又不想打开专业剪辑软件的人。Cineticv3以motiondesignskill的形式接入编程助手，由助手按指令生成动效；仓库自带60秒、1080p60的发布视频作为效果示例，并提供字幕与制作人员名单。今日新增1,369star、总star7,108、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/Leonxlnx/cinetic" target="_blank">Leonxlnx/cinetic →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">上次我们聊过 cinetic，当时我说最小尝试是先读示例、拿个 5 秒小镜头试，今天它又上榜了，我想回看的是部署条件到底有没有写清。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它自己的定位是给 coding agent 用的动效设计 skill，README 拿那条 1080p60、60 秒的 v3 发布片当招牌，这能证明作者用这套工作流做出了东西，但不等于你给一句需求就能得到同质量结果。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合的是愿意自己写清脚本、反复调镜头的人；想一键出成片、或者压根没有动效需求的，可以先跳过。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景还是给新功能发宣传片，让 agent 按脚本出画面；但依赖和环境我上次没看到，这次资料里也没补上，动手前还是得先核实一下。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">另外那段描述在“Give your age”处就断了，说明我看到的只是片段，具体怎么调用、产出什么格式，得去看完整 README 和示例，不能靠片段下结论。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以能容忍“要自己写脚本、自己调”的人值得试，想要完全省心的人就别抱这个期待。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">对，先拿一个小镜头跑通再谈整片，这个顺序我上次说的现在还成立。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它能用参数化的三维人体模型，把人的头部形状和外观精确地表示出来，并支持从单张照片推断头部。适合做三维人脸建模、计算机视觉研究和生成式AI的团队。GNM全称GenerativeaNthropometricModel，读音同genome，目标是做成最准确完整的参数化人体模型；当前开源部分包括高保真头部统计模型GNMHead和单目推断组件GNMPrediction，路线图还计划补齐更多统计模型与感知分析工具。今日新增1,240star、总star4,467、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/google/GNM" target="_blank">google/GNM →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">下一个是 google/GNM，它想做一套参数化人体模型和感知栈的开放生态，目前开源放出来的是 GNM Head，一个高保真的头部统计 3D 模型，还有 GNM Prediction。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用我想到的是做虚拟形象或者视频会议里的头部重建，但“单目输入能还原到什么精度”这件事，资料里没给可核对的数字，我不会假装用过。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它把自己定位成 3D 形变模型这一类，这在计算机视觉和图形里是成熟技术组合，成熟不等于没价值，关键看它实际精度和泛化边界，这些得看论文和评测。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁呢，做研究、做头部相关应用、愿意自己处理模型和数据的人；只想拿来即用做完整人体动画的，现在只有头部，目标对不上。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我会先看项目网页和文档，确认 GNM Head 需要什么输入、依赖什么环境，再拿一张自己的照片跑一次预测，看输出是什么形态。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">注意它写的是 roadmap 里逐步放出整套统计模型和感知技术，所以现在能用的范围要按实际仓库内容判断，别把路线图当已交付。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍“目前只有头部、生态还在铺”的人可以跟进，想要完整人体方案的要再等等。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它让你把照片和视频存在自己的服务器上，像用手机相册一样浏览、备份和管理，而不必交给第三方云服务。适合在意隐私、想自建相册的家庭用户和小团队。项目采用AGPLv3协议，提供网页端界面，社区通过Discord交流，README提供多语言版本；仓库截图展示了主界面效果。今日新增682star、总star123,048、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/immich-app/immich" target="_blank">immich-app/immich →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">immich 我们上次也聊过，当时我说它面向愿意自己维护服务器、又在意照片留在自己手里的人，今天它还在榜上，说明这个需求一直有人在。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景没变，家里一台 NAS 或小主机跑起来，手机自动备份、全家共享相册；最小尝试我还是建议先在闲置机器上按官方文档部署一遍，导入几千张照片看备份和浏览顺不顺手。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">自托管的代价是升级、备份、磁盘都得自己管，这是这类方案的固有成本；README 里标了 AGPLv3，如果你打算基于它改东西再分发，条款会有约束。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合能接受自己折腾运维、又确实需要私有相册的人；只想点两下就有的，用商业云相册更省心。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">654 个 open issue 这个数字我不拿来判断维护好坏，更想确认的是官方部署文档对硬件和迁移路径写得够不够清楚。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，star 和 issue 数量都只是线索，真正要看的是文档完整度和你自己环境跑不跑得动。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它能在你自己的设备上完成声音克隆、配音、听写、转写和有声书制作，不用把音频传到别人的服务器。适合想做多语言配音、又在意隐私或不想付订阅费的创作者。VoiceStudio定位为本地运行的ElevenLabs替代方案，支持646种语言，可跑在笔记本、台式机、服务器、手机和平板上；项目提供官网、下载页和入门文档。今日新增659star、总star131,674、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/debpalash/VoiceStudio" target="_blank">debpalash/VoiceStudio →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">VoiceStudio 上次聊过，当时我卡在“fully-local”到底要什么卡没写清，今天它又上榜，我想看看这个最痛的问题有没有落地。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它的功能面很宽，克隆、设计、配音、听写、转写、有声书，还写了 646 种语言；但这些都是宣称，真正要核的是本地推理下克隆相似度和多语言稳定性有没有可复现的对比。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">用户不会为了“本地”两个字忍受效果明显变差，除非你告诉他牺牲了什么换来了什么，这一点我上次就说了。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景比如给视频做本地配音，或者把长文转成有声书；最小尝试我会先确认部署文档里有没有明确的卡型对照，再拿自己一段短音频跑克隆看效果。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">646 这个数我仍然想要可复现的评测支撑，不然就是营销词；这块资料里没给，只能先存疑。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以适合的是愿意自己测效果、能接受本地质量取舍的人；想要开箱即用、效果和云端对齐的，先别急。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">在部署文档和最痛场景写清楚之前，我还是先观望。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它研究的是让AI助手在开放环境里递归地调用自己、拆解并完成复杂任务。适合关注智能体架构与评测的研究者和开发者。项目名为Harness²，副标题是RecursiveAgentHarnessingforanOpenWorld，配有arXiv论文、项目网站和基准测试指南；README演示了安装、配置并运行JobBench的流程，采用Apache2.0协议。今日新增352star、总star31,038、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/google-research/harness2" target="_blank">google-research/harness2 →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">最后一个是 google-research/harness2，副标题是“递归 Agent Harnessing for an Open World”，带论文、网站和 benchmark 文档，属于 agent 框架这一路。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用我理解是让 agent 在开放环境里递归地搭自己的工具链、跑 benchmark 类任务；但“递归”具体怎么工作、装完第一步干什么，资料片段里只看到安装和跑 JobBench 的命令，细节得看文档。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它把论文和 benchmark 指南放在显眼位置，这至少说明作者愿意给评测入口，但分数能不能复现、在什么条件下复现，需要你自己照着 BENCHMARKS 文档跑一遍再判断。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合的是做 agent 研究、愿意读论文和跑 benchmark 的人；想直接拿来做产品功能、不想碰研究性配置的，门槛会比较高。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我会先照 README 里的安装命令把环境建起来，跑通 JobBench 的最小样例，确认依赖和渲染那部分能不能顺利装上。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">233 个 open issue 我不会直接当成质量问题，更该核实的是 benchmark 文档是否紧跟代码、有没有常见环境问题的说明。</div>
+    <div class="time-tag">12:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍“要读论文、自己搭 benchmark 环境”的人可以试，想要现成 agent 产品的就别从这儿入手。</div>
+    <div class="time-tag">12:09</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">行，那今天就到这儿，几个项目都先按最小样例跑通再谈后续。</div>
+    <div class="time-tag">12:12</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
