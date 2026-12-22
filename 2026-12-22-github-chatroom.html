@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月22日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月22日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它能让编程助手直接根据代码生成电影感的发布短片和动态设计画面。适合需要为产品发布、活动或品牌制作宣传视频，但不想手动操作剪辑软件的开发者和团队。Cineticv3是一个面向编程助手的动态设计技能，用户把需求交给助手后即可产出成片；README中展示的v3发布片为60秒、1080p60，并附有字幕与制作人员名单，项目以TypeScript编写。今日新增1,926star、总star9,215、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/Leonxlnx/cinetic" target="_blank">Leonxlnx/cinetic →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">上次聊 cinetic 时我卡在依赖和环境没写清楚，这次资料还是只有那段 README 片段，我想先确认它到底怎么调用、产出什么。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，而且片段在“Give your age”那里就断了，说明我们看到的仍然只是开头；不过 star 已经九千多、今天涨了近两千，说明它还在持续被关注，值得回访。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以我上次说的“要自己写脚本、反复调镜头的人可以试”这个判断，现在还成立吗，还是说它已经变得更省心了？</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">从描述看它还是“motion design skill for coding agents”，也就是让编码 agent 帮你做动效，不是一键成片工具；具体场景我还是想到给新功能发宣传片。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">README 拿自己那条 60 秒 1080p60 的发布片当招牌，这只能证明作者用这套流程做出来了，不能推出一句话就能出同质量结果，这点和上次一样要留个心眼。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那适合的人还是愿意写清脚本、能接受调镜头的人；想要完全省心、或者根本不涉及动效需求的，可以先跳过。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我还是建议先读完完整 README 和示例，确认依赖和输出格式，再拿一个几秒的小镜头跑通，别一上来做整片。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它提供一套开源的三维人体参数化模型，可以按参数生成和调整人体头部等三维形状。适合做计算机视觉、图形学、生成式AI或虚拟人相关研究的开发者与研究者。GNM全称GenerativeaNthropometricModel，读音与“基因组”相近，目标是成为准确且完整的三维参数化人体模型；当前开源部分包括高保真统计三维头部模型GNMHead，以及身体模型的预览，后续路线图还计划发布更多统计模型和配套的感知与分析技术，项目以Python编写。今日新增1,839star、总star7,030、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/google/GNM" target="_blank">google/GNM →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">GNM 上次我们聊过，当时它只有头部模型、生态还在铺，这次我想看看那个“只有头部”的限制有没有变。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">README 里写的是 roadmap 会逐步放出整套统计模型和感知技术，当前开源只包含 GNM Head 和 GNM Bod 的预览，所以按资料看，完整人体还是没交付。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那上次“只想做完整人体动画的现在对不上目标”这个判断，这次资料里仍然成立。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我还是想到头部相关的应用，比如做面部几何的表示或分析；最小尝试是先看项目网页和文档，确认 GNM Head 要什么输入、依赖什么环境，再拿一张自己的照片跑一次预测看输出形态。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它自称“最准确最完整”的 3D 参数化人体模型，但这是作者宣称，资料里没给对照评测，所以我不会把它当已证实的结论。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">愿意跟进 roadmap、能接受目前只有头部的人可以继续关注；想要拿来即用做完整人体方案的，还是得再等等。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">那我先按文档把头部这一步跑通，再谈别的。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它是一款完全在本地运行的语音工具，能克隆声音、设计音色、给视频配音、听写、转写文字和制作有声书，支持646种语言。适合在意隐私、不想把音频上传到云端，或需要多语言配音与转写的个人和团队。VoiceStudio定位为开源的本地版ElevenLabs替代品，可运行在笔记本、台式机、服务器、手机和平板等设备上，提供网站、下载安装包和入门文档，项目以Python编写。今日新增1,640star、总star133,421、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/debpalash/VoiceStudio" target="_blank">debpalash/VoiceStudio →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">VoiceStudio 上次我们聊的时候我还在观望，主要卡在本地跑要什么卡没写清，这次资料里部署文档那块我还是没看到。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">646 种语言这个数我上次就存疑，这次资料里仍然没有可复现的评测支撑，所以我只能继续把它当营销词看待，不能当事实。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">不过它 star 十三万多、今天还涨一千多，说明确实有大量人在关注；但关注多不代表“开箱即用和云端对齐”这个期待被满足了。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景还是给视频做本地配音、把长文转有声书；最小尝试我会先翻部署文档找卡型对照，再拿自己一段短音频跑克隆看效果。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">描述写的是“fully-local”，但本地模型和云端效果之间的取舍它没明说，这块只能建议读者用自己的样本实测，不能替它下结论。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以愿意自己测效果、能接受本地质量取舍的人可以试；想要开箱即用、效果和云端对齐的，先别急。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">在部署文档和最痛场景写清楚之前，我还是先观望。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它是一个开源的渗透测试工具框架，帮助安全人员组织和执行对系统的安全测试。适合做安全评估、漏洞排查的渗透测试人员和安全研究团队。OpenHack自称“第一开源渗透测试框架”，项目以TypeScript编写，README中展示了StarHistory排名与当日趋势徽章，目前有69个未关闭issue。今日新增1,134star、总star4,255、主要语言TypeScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/openhackai/OpenHack" target="_blank">openhackai/OpenHack →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">OpenHack 是第一次聊，描述就一句“开源渗透测试 harness”，我想先弄清它到底帮人做什么。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">从名字和描述看，它是一个让 agent 或工具去跑渗透测试流程的框架，但 README 片段基本只有徽章，没有具体能力说明，所以现在能确认的信息很有限。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那它面向的应该是做安全测试、愿意自己搭环境的人；普通用户拿它来干什么，资料里没说清。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我猜是让 agent 按流程去探测目标系统、整理发现，但这只是从“pentest harness”推的；最小尝试我会先读完整 README 和示例，确认它要什么环境、怎么接目标，再在一个自己搭的测试环境里跑一遍。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这里要强调边界：渗透测试涉及授权和法律，资料片段没提它的使用范围和防护措施，动手前必须自己确认只在有授权的环境里用。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍自己搭靶场、自己判断授权边界的安全从业者可以试；想直接对着真实系统跑、或者不清楚合规要求的人，应该先跳过。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">所以我建议先把它当成“要自己搭环境验证”的工具，别急着对真实目标用。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>它是一款本地优先的开源AI会议笔记工具，能在不安装会议机器人的情况下记录并整理私人会议内容。适合重视隐私、希望会议记录留在自己电脑上的个人和团队。anarlog使用本地SQLite存储数据，支持自带API密钥（BYOK），以Rust和GPUI原生实现，定位为Granola的替代品；官网还提供下载、文档、安全说明以及面向欧盟与GDPR的页面，项目以Rust编写。今日新增793star、总star12,691、主要语言Rust。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/fastrepl/anarlog" target="_blank">fastrepl/anarlog →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">anarlog 上次我们聊过，当时我说先装桌面版、用一场不敏感的会录一次，这次我想看看上次提的“BYOK 会联网”那个点有没有更清楚。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它描述是 local-first、本地 SQLite、BYOK，README 还专门挂了 EU & GDPR 和 security 页面，说明作者在意隐私这块的表达；但本地优先不等于不联网，用 BYOK 调模型时内容还是会发给服务商，这点资料里仍没展开。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那上次“在意会议隐私、又愿意自己配 key 的人”这个定位，这次资料看还是没变。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用还是开完会把本地录音或转写整理成笔记、数据留在自己机器上；最小尝试我会先看它 security 页面和文档，确认数据和 key 怎么处理，再用一场不敏感的会录一次。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它是 Rust 写的桌面应用，系统和版本支持得自己核实，资料片段里没给，所以我不会假设你机器上一定能装。</div>
+    <div class="time-tag">12:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">能容忍自己配 key、自己管本地文件的人可以试；要开箱即用、团队协作托管的可以跳过。</div>
+    <div class="time-tag">12:09</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">那我先看 security 文档再决定要不要录第一场会，今天的盘点到这儿。</div>
+    <div class="time-tag">12:12</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
