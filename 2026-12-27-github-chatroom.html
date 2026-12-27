@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月27日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月27日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这个工具能帮你把任意网站变成带类型定义的接口客户端，不用自己翻网页源码找请求。适合需要抓取网站数据、又不想手动逆向接口的开发者，也支持让AI编程助手代劳浏览。它的做法是浏览网站（或由AI助手浏览），记录网站实际使用的接口，再生成干净的、带类型的客户端代码，兼容ClaudeCode、Codex、Cursor和OpenCode等工具。项目用Python编写，要求Python3.11以上，采用MIT许可证，可通过PyPI安装。今日新增1,380star、总star13,034、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">kalil0321/reverse-api-engineer →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">今天爬榜第一的是个新面孔，reverse-api-engineer，一句话说就是把网站逆向成带类型的 API 客户端，配合 Claude Code、Codex 这类编码代理用。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">我理解它干的事是：让代理去浏览或自己浏览，把页面实际调用的接口抓出来，再生成一个干净的 typed client，重点是“站点真实在用的端点”，而不是猜文档。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那具体是谁会用？比如你天天要查某个没有公开 API 的网站数据，手动开页面复制、再写爬虫解析 HTML，这工具是想让你直接拿到接口调用。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">对，一个具体场景就是内部小工具要读某个 SaaS 后台的列表数据，原来得写一堆解析逻辑，现在可能生成一个能直接调的函数，不过它依赖的代理和账号权限得先确认。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这里边界得说清：README 只说“端点是站点实际使用的”，但没讲它怎么处理鉴权、会话 cookie、动态加载和反爬，也没说生成客户端的准确率，这些都得自己核实。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以能容忍的人是愿意自己验证生成代码、并且有权访问那个站点的开发者；如果是想绕过登录限制或者批量抓别人数据，这目标本身就不该用。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">我建议的最小尝试是：挑一个你自己有账号、接口简单的站，装好 PyPI 包，让它生成客户端，再逐条比对生成的请求和浏览器网络面板是否一致。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">还有一点，13k star、今天+1380 说明关注度很高，但 open issues 才 16 条，这既可能说明反馈少也可能说明刚起步，不能拿来判断质量，得看实际生成的代码。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">另外这类项目的法律和站点条款是硬限制，适合“我本来就合法能访问、只是懒得手写解析”的人，不适合想拿它当通用爬虫的人。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">行，先拿自己的站做一次对照验证，再谈值不值得进日常流程。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个给AI编程助手用的技能包，让它在搭建界面时能给出更专业的UI/UX设计建议。适合用AI写前端、但希望产出界面更规范好看的开发者。它面向多个平台提供设计智能，README提供包括简体中文、繁体中文、日语、韩语、阿拉伯语等在内的多语言版本，方便不同地区用户上手。项目主要语言为Python，创建于2025年11月底，目前有206个未关闭issue。今日新增1,299star、总star173,094、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">nextlevelbuilder/ui-ux-pro-max-skill →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">这个是回访了，上次我们聊过它，当时留的待核实问题是它到底要哪个模型或平台支持，以及输出是给约束还是套模板。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">资料这次还是老样子，多语言 README 一大堆，中文版也有，但没看到新的评测或案例更新，所以我上次那个疑问——翻译数量不等于跨平台能力——还是没被回答。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">star 还是十几万、今天又加一千三，open issues 从上次的两百多还在两百上下，说明它反复上榜，但热度和能力是两回事。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景我再说细一点：比如你要搭一个后台管理页，它是让 AI 在设计阶段给出布局、配色、间距这类约束，帮你少犯低级错误，而不是直接产出一个成品设计。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，能力边界在于它是“skill”，也就是塞给编码代理的一段设计知识上下文，最终生成质量取决于接的那个模型和你怎么用，README 没给可复现的评测，我不会当它能力已被证实。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合谁还是老结论但更具体：接受它当辅助约束、自己拍板的设计师或前端；想一键出专业界面、或者团队没有设计把关的人，期望就不匹配。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试不变：先查清它要求的模型或平台，然后拿一个你熟悉的小页面，让它出建议，看给的是可执行的约束还是千篇一律的模板。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">我补一个待核实点：多语言 README 到底是纯翻译还是各自有平台适配说明，资料里看不出来，这直接影响它在别的技术栈上能不能用。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">那就还是那句，先验证接入和实际输出，再谈值不值得装。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个收录网上“失传视频”的仓库，把曾经火过、如今难以找到的梗视频集中保存下来供人观看。适合对早期网络梗文化感兴趣、想找回老视频的网友。收录标准是：曾在互联网火到成为梗、因各种原因难以轻易见到、不涉及法律政治红线，且仓库所有者认可。视频提交后由GitHubActions自动按实际路径更新目录，网页只含目录索引，选中视频才按需读取原片；大文件用分卷压缩包规避上传限制。README提醒光敏性癫痫或心脏病患者不要点击视频。今日新增930star、总star6,359、主要语言JavaScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank">RxinnotRstar/Rxinns-video-museum →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">下一个挺特别，Rxinns 的视频博物馆，JavaScript 写的，收录一些“失传”的、火过但难再看到的视频，今天涨了九百多星。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">README 写得很清楚：收录标准要同时满足——网上火过成梗、现在难找到、不碰法律政治红线、作者觉得可以；构建产物只有网页和目录索引，视频按需从仓库读。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">所以它本质是个带目录的归档仓库加一个网页播放器，不是那种视频网站，点进去选目录才加载原片。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景就是你想找某个老梗原片，以前得翻各种失效链接，这里目录能直接定位；但 README 自己提醒，原片格式或编码浏览器不支持就可能播不了，大陆访问还得用镜像。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">限制还有分卷压缩包那部分，因为 GitHub 不让传大文件，所以大视频拆成 001、002 那种，得全下齐再解压，这对手动下载的人是个门槛。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合能接受翻目录、自己下分卷、偶尔播不了的人；想要点开即播、稳定高清的，这仓库目标就不是那个。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我建议：先只打开网页目录，挑一个视频试试浏览器能不能直接播，再决定要不要下分卷，别一上来就全量拉。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">另外 README 里有光敏性癫痫和心脏病的警告，这个不是客套，鬼畜或惊吓类内容确实有，得当真。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对，还有镜像站别登账号的提醒，安全上要听话；能容忍这些限制、只是来怀旧找片的人适合，把它当正规视频平台用就不合适。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">先从目录试播一个，能播再谈收藏。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一套用来解决“在众多方案里挑最优”这类数学难题的开源工具，比如排班、路径规划、装箱。适合做运筹优化、物流调度、资源分配等工作的开发者和研究人员。它包含两个约束规划求解器（CP和CP-SAT）、两个线性规划求解器（Glop和PDLP），以及混合整数求解器的封装；还提供装箱、集合覆盖、背包、旅行商与车辆路径问题、图算法（最短路、最小费用流、最大流、线性指派）等算法。核心用C++编写，同时提供Python、C#、Java封装。今日新增207star、总star15,382、主要语言C++。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/google/or-tools" target="_blank">google/or-tools →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">这个是老牌了，Google 的运筹优化工具，C++ 写的，但给 Python、C#、Java 都有封装，今天涨了两百多星。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">它解决的是组合优化问题，README 列得很全：约束规划求解器、线性规划、混合整数、装箱、集合覆盖、背包、旅行商和车辆路径、图算法这些。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">翻成人话就是排班、路径规划、装箱这类“组合太多、穷举不过来”的问题，让求解器帮你找最优或可行的方案。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景比如配送路线怎么排最省、或者工厂排产，你把这些写成约束，交给它算；它不是 AI 生成，是数学求解，结果可解释。</div>
+    <div class="time-tag">12:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">边界也得说：它给的是求解器，问题建模得你自己写，资料没提它能自动理解业务；而且有些求解器是封装商业或第三方求解器的，具体用哪个、许可如何要查文档。</div>
+    <div class="time-tag">12:09</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意花时间把问题形式化、追求确定性结果的人；想一句话让 AI 出排班表的，就不是这个工具的路数。</div>
+    <div class="time-tag">12:12</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我建议：从 Python 封装入手，找一个官方 quick start 里的小例子跑通，比如简单路径或装箱，先看建模和求解流程顺不顺。</div>
+    <div class="time-tag">12:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">还有个待核实点：README 没在这段里写安装方式和平台支持细节，所以装之前得看一眼官方文档里的安装章节，别假设 pip 一装就全功能。</div>
+    <div class="time-tag">12:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">open issues 一百三十多，对这么老的项目只是反馈量线索，不能推断维护状态；能容忍自己写模型、看文档的人适合，想要开箱即用的先绕。</div>
+    <div class="time-tag">12:21</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">先跑通官方小例子，再评估要不要拿它上真实排产。</div>
+    <div class="time-tag">12:24</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>这是一个用AI帮你每天汇总新闻的工具，自动生成中英文双语简报，省去自己刷信息的时间。适合想高效跟踪资讯、又希望内容按自己关注点筛选的人。它把自己定位为“你专属的新闻雷达”，口号是“享受新闻本身，其余交给Horizon”。项目用Python编写，创建于2026年2月，已被Trendshift和HelloGitHub等平台收录推荐，目前有28个未关闭issue。今日新增1,276star、总star19,736、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最后一个是 Horizon，也是回访，上次我们聊过，当时留的疑问是它那些宣称能力到底靠不靠得住，以及适合谁。</div>
+    <div class="time-tag">12:27</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">这次资料还是那段：AI 驱动的新闻雷达，生成每日英文和中文简报，创建时间 2026 年 2 月，今天又加了一千两百多星，28 个 open issues。</div>
+    <div class="time-tag">12:30</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">上次我提的 open issues 数这次只有 28 个，但这个数字本身说明不了维护好坏，只能说明反馈量，别拿它当质量结论。</div>
+    <div class="time-tag">12:33</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体场景就是你想每天早上有一份自己关注领域的新闻摘要，它替你抓取、筛选、总结，出中英双语简报，省掉你刷好几个站的时间。</div>
+    <div class="time-tag">12:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">能力边界在“AI 总结”这层：摘要准不准、来源怎么选、去重和时效怎么保证，README 这段没细说，得自己用关注的话题核一遍输出。</div>
+    <div class="time-tag">12:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意自己配新闻源、并且会检查摘要有没有跑偏的人；想完全撒手不管、直接信它简报的，风险就落在幻觉和漏报上。</div>
+    <div class="time-tag">12:42</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">最小尝试我建议：先拿一个小集合的新闻源跑一天，把生成的简报和原文对几条，看总结是不是忠实、来源是不是可信。</div>
+    <div class="time-tag">12:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">还有个待核实点：它说支持中英双语，但没写是用同一个模型还是分别生成、质量是否一致，这得实际看同一批新闻两种语言的输出。</div>
+    <div class="time-tag">12:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">反复上榜说明关注度在，但对我们来说还是那句——先拿自己关心的几条新闻验证输出，再决定要不要放进日常。</div>
+    <div class="time-tag">12:51</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">行，先跑一天对照原文，再谈要不要天天用。</div>
+    <div class="time-tag">12:54</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
