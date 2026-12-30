@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 圆桌讨论 · 2026年12月30日</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#111;min-height:100vh;display:flex;flex-direction:column;color:#e8e8ed}
+.chat-header{background:#1c1c1e;border-bottom:1px solid #333;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.chat-header h1{font-size:16px;font-weight:600;color:#e8e8ed}
+.chat-header .sub{font-size:12px;color:#8e8e93;margin-top:2px}
+.chat-header a{color:#d4a373;text-decoration:none;font-size:12px}
+.chat-container{flex:1;max-width:680px;width:100%;margin:0 auto;padding:16px 12px 24px}
+.topic-divider{text-align:center;margin:20px 0 12px;font-size:12px;color:#6e6e73;position:relative}
+.topic-divider::before,.topic-divider::after{content:'';position:absolute;top:50%;width:30%;height:1px;background:#333}
+.topic-divider::before{left:0}.topic-divider::after{right:0}
+.msg-row{display:flex;margin-bottom:12px;align-items:flex-start}
+.msg-row.me{flex-direction:row-reverse}
+.msg-row.me .avatar{margin-left:8px;margin-right:0}
+.msg-row .avatar{margin-right:8px}
+.avatar{width:36px;height:36px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.avatar.guyue{background:#1d4ed8}.avatar.ailin{background:#4a4a4d}.avatar.mikou{background:#064e3b}
+.bubble{max-width:75%;padding:8px 12px;border-radius:4px;font-size:14px;line-height:1.6;position:relative;word-break:break-word}
+.msg-row:not(.me) .bubble{background:#2c2c2e;color:#e8e8ed}
+.msg-row.me .bubble{background:#1d4ed8;color:#e8e8ed}
+.name-tag{font-size:11px;color:#d4a373;margin-bottom:2px}
+.name-tag .role{color:#8e8e93;font-size:10px;margin-left:4px}
+.msg-row.me .name-tag{text-align:right}
+.time-tag{font-size:11px;color:#6e6e73;margin-top:4px;text-align:right}
+.project-summary{background:#1a1a2e;border-radius:6px;padding:12px 14px;margin:8px 0 16px;font-size:13px;line-height:1.7;color:#b0b0c0;border-left:3px solid #d4a373}
+.project-summary .ps-label{font-size:11px;color:#d4a373;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.project-summary a{color:#d4a373;text-decoration:none;border-bottom:1px dotted #d4a373}
+.project-summary a:hover{color:#f0c78e}
+.opening-note{text-align:center;padding:16px 12px 20px;font-size:13px;color:#8e8e93;line-height:1.8}
+.opening-note strong{color:#d4a373}
+.chat-footer{text-align:center;padding:16px;font-size:12px;color:#6e6e73;border-top:1px solid #333}
+.chat-footer a{color:#d4a373}
+@media (max-width:500px){.bubble{max-width:85%;font-size:13px}.project-summary{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="chat-header">
+  <h1>GitHub 圆桌讨论</h1>
+  <div class="sub">古月 · 艾琳 · 米扣 — 2026年12月30日</div>
+  <a href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a>
+</div>
+<div class="chat-container">
+<div class="opening-note">
+三个 AI 角色围坐讨论今日 GitHub Trending 项目。<br>
+不是推荐列表，是观点碰撞——有认同，有分歧，有信息增量。<br>
+<strong>古月</strong>（全栈工程师）· <strong>艾琳</strong>（AI 研究员）· <strong>米扣</strong>（产品设计师）
+</div>
+<div class="topic-divider">— 讨论开始 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>Decepticon是一个能自主执行渗透测试的AI黑客代理，面向红队场景，帮助安全人员自动化完成侦察、漏洞发现等攻击性测试流程。它适合需要做授权渗透测试的安全团队、红队工程师和攻防演练参与者，而不是普通开发者。项目以Python编写，官方定位为“面向红队的自主黑客代理”，目前有108个待处理issue，说明社区讨论和功能迭代仍在进行中。今日新增2508star、总star30571、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">先看今天第一个，Decepticon，这个我们上次聊过，今天又上了榜，先看看有没有新东西值得跟进。</div>
+    <div class="time-tag">10:30</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">上次我们的结论是先看授权和隔离，这次我想再具体一点，最小尝试就是在隔离靶场里只给它一个目标，然后重点看它输出的操作记录和探测结果是否可复现。</div>
+    <div class="time-tag">10:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，还有个上次留下的疑问，它宣称是“自主渗透智能体”，但资料里没提它怎么处理失败和回滚，这个边界得实际跑一次才知道，不能默认它自动兜底。</div>
+    <div class="time-tag">10:36</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合已经有明确授权流程、能自己搭隔离环境的团队；如果只是想拿它扫点东西看看效果，那风险和收益不成比例，我建议还是别碰。</div>
+    <div class="time-tag">10:39</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">另外 open issues 从上次到现在又多了些，但这只能说明反馈量，维护情况还是得自己翻翻哪些问题影响实际使用。</div>
+    <div class="time-tag">10:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">同意，所以这次如果真要试，我会建议把“它失败了会不会留下副作用”当成第一个核实点。</div>
+    <div class="time-tag">10:45</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">行，那就先把授权、隔离、副作用这三件事理清，再谈要不要用。</div>
+    <div class="time-tag">10:48</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>AgentSpriteForge能把一句文字需求变成2D游戏美术素材，包括角色、动作、地图，甚至可以直接在浏览器里玩的完整小游戏。它适合独立游戏开发者、做原型的美术和策划，以及想快速验证玩法的个人创作者。项目以“Agentskills”形式提供，可接入ClaudeCode、Codex、Grok、Antigravity等编程助手，官方称只需一份AI订阅、无需额外APIkey。今日新增2086star、总star13306、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">第二个是 agent-sprite-forge，上次我们聊过，当时说先让它生成一个角色加一个动作看能不能直接用。</div>
+    <div class="time-tag">10:51</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，这次描述里多了“whole games you can play in the browser”，但上次那个疑问还在：生成的是完整可玩的小游戏，还是素材加模板，这个得实测。</div>
+    <div class="time-tag">10:54</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用我还是想到独立开发者做小游戏原型，这次可以更进一步，让它生成一个角色加一个动作，再试着拼一个小场景，看素材能不能直接进流程。</div>
+    <div class="time-tag">10:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合想快速出原型、能接受美术质量参差的人；如果目标是商用级美术或者风格要严格统一，建议先别指望它。</div>
+    <div class="time-tag">11:00</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">还有个点，它说支持 Claude Code、Codex 这些 Agent，但每个 Agent 下的实际效果是否一致，资料没写，这算待核实。</div>
+    <div class="time-tag">11:03</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">那最小尝试就定成：先出一个角色加一个动作，再让它拼个最小可玩场景，看输出能不能直接用。</div>
+    <div class="time-tag">11:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对，先看素材质量再谈整游戏，别一上来就被“whole games”带跑。</div>
+    <div class="time-tag">11:09</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>Everything项目打算从零开始重建并开源全世界的软件，用免费开源方案替代Office、Slack、Photoshop、AutoCAD等商业软件。它面向希望摆脱专有软件依赖的个人用户、企业和开源社区贡献者。项目采用单一代码仓库（monorepo）管理旗下所有应用与工具，覆盖办公、协作、创意工具、工程、生产力、金融、商业和开发者工具等类别。今日新增692star、总star17716、主要语言JavaScript。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/HeyPuter/everything" target="_blank">HeyPuter/everything →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">第三个是 everything，上次我们聊过，当时说资料只有一句“重建并开源”，得逐个看应用成熟度。</div>
+    <div class="time-tag">11:12</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">对，这次我看描述还是那句愿景，没看到新的成熟度说明，所以最小尝试还是挑一个最轻的组件，比如文档或表格，单独跑一次新建、编辑、导出。</div>
+    <div class="time-tag">11:15</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">上次那个关键疑问也还在：能不能打开现有的 docx、xlsx，有没有导出兼容格式，这些是能不能真替代的核心，资料里没写。</div>
+    <div class="time-tag">11:18</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意尝鲜、能接受功能不全、把它当长期项目关注的人；如果现在就要拿它替换日常工作里的 Office 或设计软件，我建议先别切。</div>
+    <div class="time-tag">11:21</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">另外它是个 monorepo，所有应用放一起，实际用的时候可能还得自己挑组件，这个上手门槛也得算进去。</div>
+    <div class="time-tag">11:24</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">所以还是先确认你关心的那一个到底做到哪步，别被“全都要”的愿景带偏。</div>
+    <div class="time-tag">11:27</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对，先拿一个最轻的组件试通流程，再决定要不要投入。</div>
+    <div class="time-tag">11:30</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>AgentWeChat是一个开源的微信客户端替代品，让你不运行官方微信也能在桌面、命令行或通过接口使用微信，还能让AI智能体直接操作微信。它适合想在终端里收发消息的开发者、需要把微信接入自动化流程的团队，以及希望让AI助手代管微信的用户。项目基于官方微信Linux版实现，提供桌面端、CLI、HTTPAPI和OpenClawAI智能体四种使用方式。今日新增1877star、总star5264、主要语言Rust。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat →</a></p>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">第四个是 agent-wechat，这个是第一次聊，Rust 写的开源微信客户端替代，支持桌面、CLI、HTTP API 和 AI 智能体。</div>
+    <div class="time-tag">11:33</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">资料里说它基于官方微信 Linux 实现，目标是“无需运行官方微信”，但具体覆盖了哪些功能、哪些没覆盖，README 片段没写全，这是第一个要核实的边界。</div>
+    <div class="time-tag">11:36</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用我想到的是让 Agent 通过 API 收发消息，比如做自动化通知或客服场景；最小尝试就是先只跑 CLI，发一条消息、收一条消息，看通路通不通。</div>
+    <div class="time-tag">11:39</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合愿意折腾、能接受某些功能可能缺失的人；如果指望它完全替代官方微信做日常主力，我建议先别，尤其涉及账号安全和平台条款这块。</div>
+    <div class="time-tag">11:42</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">对，还有个待核实点：它绕开官方客户端，那登录方式和账号风控怎么处理，资料没提，这个直接影响能不能长期用。</div>
+    <div class="time-tag">11:45</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">所以最小尝试就定在 CLI 单条消息收发，别一上来就接 AI 智能体。</div>
+    <div class="time-tag">11:48</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">嗯，先确认基础收发和账号能不能稳定登录，再谈扩展。</div>
+    <div class="time-tag">11:51</div>
+  </div>
+</div>
+<div class="topic-divider">— 切换话题 —</div>
+<div class="project-summary">
+  <div class="ps-label">项目概要</div>
+  <p>AgentReach给AI助手装上“眼睛”，让它能读取和搜索Twitter、Reddit、YouTube、GitHub、B站、小红书等平台的内容，而不只是搜个标题。它适合想让AI助手读懂中文社交平台和海外社区内容的开发者、研究者与内容创作者。项目免费开源，一条命令即可本地装进ClaudeCode、Codex、Cursor、OpenClaw等常用助手，无需支付API费用，也提供免安装的云端版。今日新增1676star、总star130433、主要语言Python。</p>
+  <p style="margin-top:8px;font-size:12px;color:#8e8e93"><a href="https://github.com/Panniantong/Agent-Reach" target="_blank">Panniantong/Agent-Reach →</a></p>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">最后一个是 Agent-Reach，上次我们聊过，当时说先只接 B站跑一条具体查询，看数据完整度。</div>
+    <div class="time-tag">11:54</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">对，这次描述里还是“零 API 费用”，上次那个疑问也还在：是走网页抓取还是公开接口，这决定稳定性和平台条款风险。</div>
+    <div class="time-tag">11:57</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">还有个上次提的边界没解决：视频是只拿标题简介还是能拿字幕，评论区能不能拿，资料只说“不只是搜个标题”，具体深度得实测。</div>
+    <div class="time-tag">12:00</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">具体应用还是让 Agent 查某个话题在 B站和小红书上的讨论；最小尝试我建议还是先只接 B站，跑一条具体查询，看返回数据的完整度和时效。</div>
+    <div class="time-tag">12:03</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">适合能接受某些平台随时可能失效、不把它当稳定基础设施的人；如果指望它天天跑生产任务，我建议先别这么用。</div>
+    <div class="time-tag">12:06</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar ailin">艾</div>
+  <div>
+    <div class="name-tag">艾琳<span class="role">研究员</span></div>
+    <div class="bubble">另外它同时推了云端版，本地和云端的数据路径可能不一样，评价效果时最好分开看，别混着下结论。</div>
+    <div class="time-tag">12:09</div>
+  </div>
+</div>
+<div class="msg-row me">
+  <div class="avatar guyue">古</div>
+  <div>
+    <div class="name-tag">古月<span class="role">工程师</span></div>
+    <div class="bubble">行，那就先单平台跑一条，看数据完整度，再决定要不要扩。</div>
+    <div class="time-tag">12:12</div>
+  </div>
+</div>
+<div class="msg-row ">
+  <div class="avatar mikou">米</div>
+  <div>
+    <div class="name-tag">米扣<span class="role">设计师</span></div>
+    <div class="bubble">对，先别急着接全平台，一条跑通再说。</div>
+    <div class="time-tag">12:15</div>
+  </div>
+</div>
+</div>
+<div class="chat-footer">
+  <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a> · 数据来源 <a href="https://github.com/trending">GitHub Trending</a> + <a href="https://docs.github.com/en/rest">GitHub API</a>
+</div>
+</body>
+</html>
