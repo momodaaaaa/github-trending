@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 半月精选 · 2026年12月下半月</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b0d10;--panel:#15181d;--panel2:#1c2026;--line:#2b3139;--text:#eef1f5;--muted:#9aa3ad;--accent:#d4a373;--green:#72d6b4;--blue:#8ab4f8}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+.page{max-width:920px;margin:0 auto;padding:34px 18px 50px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+.kicker{font-size:11px;color:var(--accent);letter-spacing:1.5px;font-weight:700}
+.back{font-size:12px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--accent)}
+h1{font-size:28px;line-height:1.2;margin-bottom:10px}
+.subtitle{color:var(--muted);font-size:14px;line-height:1.7;max-width:720px}
+.overview{margin:22px 0 20px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;color:var(--muted);font-size:13px;line-height:1.8}
+.overview strong{color:var(--text)}
+.picks{display:flex;flex-direction:column;gap:14px}
+.pick{display:grid;grid-template-columns:58px 1fr;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.rank{display:flex;align-items:flex-start;justify-content:center;padding-top:19px;background:var(--panel2);color:var(--accent);font-weight:700;font-size:15px}
+.pick-body{padding:17px 18px 16px}
+.pick-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.project-link{color:var(--text);text-decoration:none;font-weight:700;font-size:17px;word-break:break-word}
+.project-link:hover{color:var(--accent)}
+.meta{color:var(--muted);font-size:12px;margin-top:5px;line-height:1.5}
+.score{text-align:right;color:var(--accent);font-size:13px;white-space:nowrap}
+.score strong{font-size:25px;color:var(--green)}
+.score span{color:var(--muted);font-size:11px}
+.potential{display:block;margin-top:4px;color:var(--accent);font-size:11px}
+.details{margin:13px 0 9px;color:#e4e8ed;font-size:14px;line-height:1.8}
+.why{margin:0 0 13px;color:var(--accent);font-size:13px;line-height:1.7}
+.why b{font-weight:600}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;padding-top:12px;border-top:1px solid var(--line)}
+.info-grid div{display:flex;flex-direction:column;gap:3px}
+.info-grid b{font-size:11px;color:var(--accent);font-weight:600}
+.info-grid span{font-size:12px;color:var(--muted);line-height:1.55}
+.score-detail{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.score-detail span{font-size:11px;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:3px 6px}
+footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.8}
+footer a{color:var(--accent);text-decoration:none}
+@media (max-width:640px){.page{padding:24px 12px 36px}h1{font-size:23px}.pick{grid-template-columns:42px 1fr}.rank{font-size:13px}.pick-body{padding:14px 13px}.pick-top{flex-direction:column}.score{text-align:left}.info-grid{grid-template-columns:1fr}.subtitle{font-size:13px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="topline"><span class="kicker">GITHUB BIWEEKLY PICKS</span><a class="back" href="https://momodaaaaa.github.io/github-trending/">← 返回首页</a></div>
+  <h1>GitHub 半月精选</h1>
+  <p class="subtitle">2026年12月下半月 · 从 40 个候选项目中筛出 8 个值得尝试的项目</p>
+  <div class="overview">筛选标准：<strong>实际可用性 30</strong> + <strong>上手难度 25</strong> + <strong>项目成熟度 20</strong> + <strong>差异化价值 15</strong> + <strong>热度 10</strong>。重复上榜只算一个名额，但会作为正向信号。数据窗口：2026-12-16 至 2026-12-31。</div>
+  <section class="picks"><article class="pick">
+  <div class="rank">#1</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a>
+        <div class="meta">Shell · 363,748 stars · 半月上榜 4 次 · 最近 2026-12-31</div>
+      </div>
+      <div class="score"><strong>77</strong><span>/100</span></div>
+    </div>
+    <p class="details">这是一套作者日常写代码时给AI编程助手用的技能集合，目的是让助手按真实工程方式干活，而不是随手生成代码。这些技能刻意做得小、易改、可组合，用来替代那些接管整个流程、出问题难排查的做法，内容直接来自作者的.agents目录。适合有经验的开发者，想给助手加一些可控、可组合的小规则。</p>
+    <p class="why"><b>为什么值得试：</b>小而可组合的AI编程技能，能按需挑一个试</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>已用AI编程助手的开发者</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>别一次接整套，先确认所选技能有人维护</span></div>
+      <div><b>第一步</b><span>挑一个小技能跑一个真实小需求</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 22/30</span>
+      <span>易用 18/25</span>
+      <span>成熟 16/20</span>
+      <span>差异 11/15</span>
+      <span>热度 10/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#2</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a>
+        <div class="meta">Python · 25,020 stars · 半月上榜 3 次 · 最近 2026-12-29</div>
+      </div>
+      <div class="score"><strong>77</strong><span>/100</span></div>
+    </div>
+    <p class="details">这是一款个人AI新闻雷达，帮你把每天刷不完的新闻筛成一份专属简报，少看噪音、多看重点。它用AI对新闻做筛选和聚合，让用户直接读新闻本身，其余整理工作交给工具完成。适合想用AI自动追踪资讯、又不想被信息流淹没的人。</p>
+    <p class="why"><b>为什么值得试：</b>AI新闻雷达，把信息流筛成个人简报，易验证</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>想用AI追踪资讯的个人用户</span></div>
+      <div><b>上手难度</b><span>低</span></div>
+      <div><b>注意事项</b><span>先拿自己关心的几条新闻对照原文验证输出</span></div>
+      <div><b>第一步</b><span>跑一天简报并与原文核对</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 22/30</span>
+      <span>易用 19/25</span>
+      <span>成熟 16/20</span>
+      <span>差异 11/15</span>
+      <span>热度 9/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#3</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">Panniantong/Agent-Reach</a>
+        <div class="meta">Python · 131,838 stars · 半月上榜 3 次 · 最近 2026-12-30</div>
+      </div>
+      <div class="score"><strong>76</strong><span>/100</span></div>
+    </div>
+    <p class="details">AgentReach给AI助手装上“眼睛”，让它能读取和搜索Twitter、Reddit、YouTube、GitHub、B站、小红书等平台的内容，而不只是搜个标题。它免费开源，一条命令即可本地装进ClaudeCode、Codex、Cursor、OpenClaw等常用助手，无需支付API费用，也提供免安装的云端版。适合想让AI助手读懂中文社交平台和海外社区内容的开发者、研究者与内容创作者。</p>
+    <p class="why"><b>为什么值得试：</b>一条命令让AI助手读多平台内容，零API费用</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>想让AI读社交平台内容的创作者与研究者</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>先单平台跑通，别急着接全平台</span></div>
+      <div><b>第一步</b><span>选一个平台跑一条查询看数据完整度</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 22/30</span>
+      <span>易用 17/25</span>
+      <span>成熟 16/20</span>
+      <span>差异 12/15</span>
+      <span>热度 9/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#4</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a>
+        <div class="meta">Python · 90,705 stars · 本期首次上榜 · 最近 2026-12-28</div>
+      </div>
+      <div class="score"><strong>75</strong><span>/100</span></div>
+    </div>
+    <p class="details">MinerU把PDF、Office文档这类复杂文件转成AI能直接读的Markdown或结构化JSON。它能对扫描件和文档图片做OCR，提取文字、表格、公式和图片，支持分段读取长文档，并可标注内容来自原文档的哪一页或哪个区块，方便引用溯源。适合需要让AI处理长文档、扫描件、表格和公式的研究者与开发者。</p>
+    <p class="why"><b>为什么值得试：</b>PDF转LLM可用Markdown，OCR表格公式齐全</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>需让AI处理长文档的研究者与开发者</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>许可证为NOASSERTION，需确认商用条款</span></div>
+      <div><b>第一步</b><span>拿一份文档转换并对照原文核对</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 22/30</span>
+      <span>易用 16/25</span>
+      <span>成熟 17/20</span>
+      <span>差异 12/15</span>
+      <span>热度 8/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#5</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a>
+        <div class="meta">Python · 16,100 stars · 半月上榜 3 次 · 最近 2026-12-31</div>
+      </div>
+      <div class="score"><strong>73</strong><span>/100</span></div>
+    </div>
+    <p class="details">这是一组给编程助手用的技能脚本，能把一句需求变成2D游戏美术素材，包括角色、动作、地图，甚至能在浏览器里直接玩的完整小游戏。它用Python编写，配合ClaudeCode、Codex等编程助手使用，README说明只需一个AI订阅、不需要APIkey。适合想快速做游戏原型、又不想自己画图的人。</p>
+    <p class="why"><b>为什么值得试：</b>一句话生成2D游戏素材，适合快速做原型</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>想做游戏原型又不想画图的人</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>“一个订阅就够”是作者宣称，需自己跑通验证</span></div>
+      <div><b>第一步</b><span>先生成一组角色素材看质量</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 20/30</span>
+      <span>易用 17/25</span>
+      <span>成熟 15/20</span>
+      <span>差异 12/15</span>
+      <span>热度 9/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#6</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a>
+        <div class="meta">TypeScript · 119,675 stars · 本期首次上榜 · 最近 2026-12-25</div>
+      </div>
+      <div class="score"><strong>73</strong><span>/100</span></div>
+    </div>
+    <p class="details">T3Code让你在任何电脑或手机上远程操控ClaudeCode、Codex等编程助手，自称是编程助手的开源控制平面。它提供桌面端、iOS、Android、网页版和文档，README示例展示了桌面端已完成的Claude对话与手机端请求批准Codex命令并排使用的场景。适合离开工位后还想查看进度、批准命令的开发者。</p>
+    <p class="why"><b>为什么值得试：</b>手机远程操控编程助手，离开工位也能批命令</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>离开工位仍想查看进度的开发者</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>先小范围试连，别急着全量接入</span></div>
+      <div><b>第一步</b><span>手机端试连一次并批准一条命令</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 20/30</span>
+      <span>易用 16/25</span>
+      <span>成熟 16/20</span>
+      <span>差异 12/15</span>
+      <span>热度 9/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#7</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">fastrepl/anarlog</a>
+        <div class="meta">Rust · 15,504 stars · 半月上榜 2 次 · 最近 2026-12-22</div>
+      </div>
+      <div class="score"><strong>71</strong><span>/100</span></div>
+    </div>
+    <p class="details">anarlog是一款本地优先的开源AI会议笔记工具，能在不安装会议机器人的情况下记录并整理私人会议内容。它使用本地SQLite存储数据，支持自带API密钥（BYOK），以Rust和GPUI原生实现，定位为Granola的替代品。适合重视隐私、希望会议记录留在自己电脑上的个人和团队。</p>
+    <p class="why"><b>为什么值得试：</b>本地优先AI会议笔记，无机器人、数据留本机</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>重视隐私、愿自配API key的个人</span></div>
+      <div><b>上手难度</b><span>中</span></div>
+      <div><b>注意事项</b><span>需自己配key管本地文件，先看安全文档</span></div>
+      <div><b>第一步</b><span>读security文档后录一场短会验证</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 20/30</span>
+      <span>易用 15/25</span>
+      <span>成熟 16/20</span>
+      <span>差异 12/15</span>
+      <span>热度 8/10</span>
+    </div>
+  </div>
+</article>
+<article class="pick">
+  <div class="rank">#8</div>
+  <div class="pick-body">
+    <div class="pick-top">
+      <div>
+        <a class="project-link" href="https://github.com/cursor/plugins" target="_blank" rel="noopener">cursor/plugins</a>
+        <div class="meta">TypeScript · 34,004 stars · 本期首次上榜 · 最近 2026-12-31</div>
+      </div>
+      <div class="score"><strong>70</strong><span>/100</span></div>
+    </div>
+    <p class="details">这是Cursor的官方插件仓库，给编辑器装上一批官方插件，让写代码时能直接调用团队流程、学习计划和代码审查等现成能力。仓库里每个插件是根目录下的独立文件夹，各自带一份plugin.json清单，README用表格列出teaching、continual-learning、cursor-team-kit、thermos等插件及其作者、分类和简介。适合用Cursor做开发的个人和团队，想省去自己搭工作流的人可以看看。</p>
+    <p class="why"><b>为什么值得试：</b>Cursor官方插件集，装一个即可试出效果</p>
+    <div class="info-grid">
+      <div><b>适合谁</b><span>用Cursor做开发的个人与团队</span></div>
+      <div><b>上手难度</b><span>低</span></div>
+      <div><b>注意事项</b><span>许可证未知，别一次全上，先装一个用一周</span></div>
+      <div><b>第一步</b><span>装一个插件用一周观察效果</span></div>
+    </div>
+    <div class="score-detail">
+      <span>实用 20/30</span>
+      <span>易用 17/25</span>
+      <span>成熟 14/20</span>
+      <span>差异 10/15</span>
+      <span>热度 9/10</span>
+    </div>
+  </div>
+</article></section>
+  <footer>数据来自每日 GitHub 圆桌讨论与 GitHub API。完整讨论请访问 <a href="https://momodaaaaa.github.io/github-trending/">github-trending</a>。</footer>
+</main>
+</body>
+</html>
